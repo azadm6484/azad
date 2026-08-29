@@ -510,7 +510,7 @@ const Portfolio = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 px-0">
                   <StatCard icon="/assets/project.png" value="6" label="Live Projects" />
-                  <StatCard icon="https://img.icons8.com/fluency/96/stopwatch.png" value="1.5" label="Years Experience" decimals={1} />
+                  <StatCard icon="https://img.icons8.com/fluency/96/stopwatch.png" value="1.6" label="Years Experience" decimals={1} />
                   <StatCard icon="/assets/Countries_Served.png" value="3" label="Countries Served" />
                 </div>
               </div>
