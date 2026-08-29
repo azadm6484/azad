@@ -477,7 +477,7 @@ const Portfolio = () => {
                   <a href="#projects" className="glow-button w-full sm:w-auto px-5 py-2.5 text-xs md:text-sm">
                     Explore Lab
                   </a>
-                  <a href="./azad_new_resume.pdf" download="azad_new_resume.pdf" className="w-full sm:w-auto px-5 py-2.5 rounded-full border-2 border-slate-200 text-[#0f172a] font-bold hover:bg-slate-50 transition-all text-xs md:text-sm">
+                  <a href="/assets/azad_new_resume.pdf" download="azad_new_resume.pdf" className="w-full sm:w-auto px-5 py-2.5 rounded-full border-2 border-slate-200 text-[#0f172a] font-bold hover:bg-slate-50 transition-all text-xs md:text-sm">
                     Download_CV
                   </a>
                 </div>
