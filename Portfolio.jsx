@@ -460,7 +460,7 @@ const Portfolio = () => {
 
                 <div className="grid grid-cols-3 gap-2 md:gap-3 mb-6">
                   <div className="p-2 md:p-4 bg-slate-50/50 rounded-[16px] md:rounded-[24px] border border-white">
-                    <p className="text-lg md:text-xl font-black text-[#0f172a]">1.5+</p>
+                    <p className="text-lg md:text-xl font-black text-[#0f172a]">1.6+</p>
                     <p className="text-[7px] md:text-[9px] font-bold text-[#64748b] uppercase tracking-widest mt-0.5">Years</p>
                   </div>
                   <div className="p-2 md:p-4 bg-slate-50/50 rounded-[16px] md:rounded-[24px] border border-white">
@@ -505,11 +505,11 @@ const Portfolio = () => {
               <div className="md:col-span-8 px-4">
                 <h2 className="text-3xl md:text-5xl font-bold mb-6 shimmer-text">About Me</h2>
                 <p className="text-[#64748b] text-base md:text-lg leading-relaxed mb-8">
-                  I'm a Full Stack Developer with 1.5+ years of experience at Morpheme Webnexus Pvt Ltd, where I built and shipped 4 live production applications for clients in India, Australia, and the US. I specialise in React.js, Node.js, PostgreSQL, and automation workflows using n8n. I'm passionate about building robust, scalable solutions that solve real-world problems. B.Tech graduate in AI & ML from AKTU University.
+                  I'm a Full Stack Developer with 1.6+ years of experience at Morpheme Webnexus Pvt Ltd, where I built and shipped 6 live production applications for clients in India, Australia, and the US. I specialise in React.js, Node.js, PostgreSQL, and automation workflows using n8n. I'm passionate about building robust, scalable solutions that solve real-world problems. B.Tech graduate in AI & ML from AKTU University.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 px-0">
-                  <StatCard icon="/assets/project.png" value="4" label="Live Projects" />
+                  <StatCard icon="/assets/project.png" value="6" label="Live Projects" />
                   <StatCard icon="https://img.icons8.com/fluency/96/stopwatch.png" value="1.5" label="Years Experience" decimals={1} />
                   <StatCard icon="/assets/Countries_Served.png" value="3" label="Countries Served" />
                 </div>
@@ -522,11 +522,11 @@ const Portfolio = () => {
             <h2 className="text-4xl md:text-6xl font-black mb-4 text-[#0f172a] tracking-tighter text-center">CORE SKILLS</h2>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 px-0">
-              <SkillCard icon="react" title="Frontend" skills={["React.js", "Redux", "JS", "HTML", "CSS"]} percent={90} theme="pastel-peach" />
+              <SkillCard icon="react" title="Frontend" skills={["React.js", "Next.js", "Redux", "JS", "HTML", "CSS"]} percent={90} theme="pastel-peach" />
               <SkillCard icon="https://img.icons8.com/fluency/96/artificial-intelligence.png" title="AI Dev" skills={["Cursor", "GitHub Copilot", "Lovable", "ChatGPT"]} percent={92} theme="pastel-blue" />
               <SkillCard icon="nodedotjs" title="Backend" skills={["Node.js", "Express", "Python", "Flask", "Auth"]} percent={85} theme="pastel-green" />
               <SkillCard icon="n8n" title="Automation" skills={["n8n", "Google APIs", "Meta APIs", "Bots"]} percent={85} theme="pastel-purple" />
-              <SkillCard icon="postgresql" title="Databases" skills={["PostgreSQL", "Supabase", "Redis"]} percent={80} theme="pastel-peach" />
+              <SkillCard icon="postgresql" title="Databases" skills={["PostgreSQL", "MongoDB", "Supabase", "Redis"]} percent={80} theme="pastel-peach" />
               <SkillCard icon="git" title="Tools" skills={["Git", "GitHub", "Postman", "CORS"]} percent={88} theme="pastel-blue" />
             </div>
           </Section>
@@ -543,7 +543,7 @@ const Portfolio = () => {
 
                 <ul className="space-y-3">
                   {[
-                    "Built and deployed 4 production web applications for clients across India, Australia, and the US",
+                    "Built and deployed 6 production web applications for clients across India, Australia, and the US",
                     "Designed REST APIs with JWT authentication and role-based access control for multi-tenant systems",
                     "Implemented Redis caching for high-frequency queries, improving backend response performance",
                     "Developed n8n automation workflows integrating Google, Meta, Notion, Slack, and WhatsApp APIs",
@@ -576,6 +576,30 @@ const Portfolio = () => {
                 desc="Election Campaign Intelligence Platform. AI-powered campaign platform with voter segmentation, real-time analytics, and WhatsApp outreach."
                 tech={["React.js", "Flask", "Python", "Supabase"]}
                 link="https://www.myconnexa.app/"
+              />
+              <ProjectCard
+                name="Rakaarituals"
+                desc="Spiritual Wellness E-Commerce Platform. Full storefront, catalog, cart, checkout, and admin panel — with Cloudinary media, order tracking, returns, and auth."
+                tech={["Next.js", "Node.js", "MongoDB", "Cloudinary", "React.js"]}
+                link="https://rakaarituals.com"
+                highlights={[
+                  "Built the full e-commerce platform end-to-end — storefront, product catalog, cart, checkout, and admin panel — using Next.js and MongoDB.",
+                  "Implemented Cloudinary-based image pipelines for fast, optimized product media delivery across the storefront.",
+                  "Developed customer-facing features including order tracking, returns workflow, and account authentication.",
+                  "Built an admin panel for product, order, and content management, enabling the business to operate independently post-launch.",
+                ]}
+              />
+              <ProjectCard
+                name="Adlyngo"
+                desc="Creative & Digital Growth Agency Website. Marketing site with galleries, testimonials, lead capture, WhatsApp contact, and SEO-focused performance."
+                tech={["Next.js", "Node.js", "MongoDB", "Cloudinary", "React.js"]}
+                link="https://adlyngo.com"
+                highlights={[
+                  "Delivered the complete marketing website — home, video gallery, creative gallery, testimonials, and contact/lead capture pages — using Next.js.",
+                  "Integrated Cloudinary for optimized delivery of media-heavy creative and video gallery content.",
+                  "Built a WhatsApp-integrated contact flow and newsletter signup to support lead generation for the agency.",
+                  "Focused on performance and SEO to support the agency's client-facing case studies and portfolio showcase.",
+                ]}
               />
               <ProjectCard
                 name="ShowTrail"
@@ -900,7 +924,7 @@ const SkillCard = ({ icon, title, skills, percent, theme = "glass-card" }) => {
 };
 
 
-const ProjectCard = ({ name, desc, tech, link }) => {
+const ProjectCard = ({ name, desc, tech, link, highlights }) => {
   const tiltRef = useRef(null);
   const [tilt, setTilt] = useState({ x: 0, y: 0, shineX: 50, shineY: 50 });
 
@@ -932,7 +956,17 @@ const ProjectCard = ({ name, desc, tech, link }) => {
       <div className="h-2 w-full bg-gradient-to-r from-[#2dd4bf] to-[#0d9488]" />
       <div className="p-8">
         <h3 className="text-2xl font-bold mb-4 text-[#0f172a]">{name}</h3>
-        <p className="text-[#64748b] mb-6 leading-relaxed font-medium">{desc}</p>
+        <p className={`text-[#64748b] leading-relaxed font-medium ${highlights?.length ? 'mb-4' : 'mb-6'}`}>{desc}</p>
+        {highlights?.length ? (
+          <ul className="space-y-2 mb-6">
+            {highlights.map((point) => (
+              <li key={point} className="flex items-start">
+                <span className="w-1.5 h-1.5 bg-[#2dd4bf] rounded-full mt-2 mr-3 flex-shrink-0" />
+                <span className="text-[#64748b] text-sm leading-relaxed">{point}</span>
+              </li>
+            ))}
+          </ul>
+        ) : null}
         <div className="flex flex-wrap gap-2 mb-8">
           {tech.map(t => (
             <span key={t} className="px-3 py-1 border border-[#2dd4bf]/20 text-[#2dd4bf] text-xs font-bold rounded-lg uppercase">
