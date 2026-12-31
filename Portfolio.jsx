@@ -189,25 +189,37 @@ const Portfolio = () => {
   const [scrolled, setScrolled] = useState(false);
   const [lightbox, setLightbox] = useState(null);
   const [formStatus, setFormStatus] = useState('idle'); // idle, sending, success, error
+  const [formError, setFormError] = useState('');
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
 
   const handleFormSubmit = async (e) => {
     e.preventDefault();
     setFormStatus('sending');
+    setFormError('');
     try {
-      const response = await fetch('https://portfoliobackend-ten.vercel.app/', {
+      const apiUrl = (import.meta.env.CONTACT_API_URL || 'https://portfoliobackend-ten.vercel.app/api/contact').trim();
+      const headers = { 'Content-Type': 'application/json' };
+      const apiKey = import.meta.env.CONTACT_API_KEY;
+      if (apiKey) {
+        headers['x-api-key'] = apiKey;
+      }
+
+      const response = await fetch(apiUrl, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers,
         body: JSON.stringify(formData),
       });
+      const result = await response.json().catch(() => null);
       if (response.ok) {
         setFormStatus('success');
         setFormData({ name: '', email: '', message: '' });
         setTimeout(() => setFormStatus('idle'), 5000);
       } else {
+        setFormError(result?.message || 'Failed to send message. Please try again.');
         setFormStatus('error');
       }
     } catch (err) {
+      setFormError('Network error. Please try again.');
       setFormStatus('error');
     }
   };
@@ -867,6 +879,9 @@ const Portfolio = () => {
                   </button>
                   {formStatus === 'success' && (
                     <p className="text-center text-green-600 font-bold text-xs animate-bounce mt-2">Thank you! Your message reached the lab.</p>
+                  )}
+                  {formStatus === 'error' && formError && (
+                    <p className="text-center text-red-600 font-bold text-xs mt-2">{formError}</p>
                   )}
                 </form>
               </div>
