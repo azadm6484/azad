@@ -460,11 +460,11 @@ const Portfolio = () => {
 
                 <div className="grid grid-cols-3 gap-2 md:gap-3 mb-6">
                   <div className="p-2 md:p-4 bg-slate-50/50 rounded-[16px] md:rounded-[24px] border border-white">
-                    <p className="text-lg md:text-xl font-black text-[#0f172a]">1.6+</p>
+                    <p className="text-lg md:text-xl font-black text-[#0f172a]">1.5+</p>
                     <p className="text-[7px] md:text-[9px] font-bold text-[#64748b] uppercase tracking-widest mt-0.5">Years</p>
                   </div>
                   <div className="p-2 md:p-4 bg-slate-50/50 rounded-[16px] md:rounded-[24px] border border-white">
-                    <p className="text-lg md:text-xl font-black text-[#0f172a]">4+</p>
+                    <p className="text-lg md:text-xl font-black text-[#0f172a]">6+</p>
                     <p className="text-[7px] md:text-[9px] font-bold text-[#64748b] uppercase tracking-widest mt-0.5">Projects</p>
                   </div>
                   <div className="p-2 md:p-4 bg-slate-50/50 rounded-[16px] md:rounded-[24px] border border-white">
@@ -504,13 +504,15 @@ const Portfolio = () => {
 
               <div className="md:col-span-8 px-4">
                 <h2 className="text-3xl md:text-5xl font-bold mb-6 shimmer-text">About Me</h2>
+
                 <p className="text-[#64748b] text-base md:text-lg leading-relaxed mb-8">
-                  I'm a Full Stack Developer with 1.6+ years of experience at Morpheme Webnexus Pvt Ltd, where I built and shipped 6 live production applications for clients in India, Australia, and the US. I specialise in React.js, Node.js, PostgreSQL, and automation workflows using n8n. I'm passionate about building robust, scalable solutions that solve real-world problems. B.Tech graduate in AI & ML from AKTU University.
+                  I'm a Full Stack Developer with 1.5+ years of professional experience at Morpheme Webnexus Pvt Ltd, where I built and shipped 6 live production applications for clients across India, Australia, and the US. I specialize in building scalable applications using React.js, Next.js, Node.js, Express.js, Python, and FastAPI, with PostgreSQL, MongoDB, and Redis for data management and caching. I also work with Docker and Kubernetes for containerization and deployment, along with n8n for workflow automation. Passionate about building robust, maintainable solutions that solve real-world problems. B.Tech graduate in Computer Science (AI & ML) from AKTU.
                 </p>
+
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 px-0">
                   <StatCard icon="/assets/project.png" value="6" label="Live Projects" />
-                  <StatCard icon="https://img.icons8.com/fluency/96/stopwatch.png" value="1.6" label="Years Experience" decimals={1} />
+                  <StatCard icon="https://img.icons8.com/fluency/96/stopwatch.png" value="1.5" label="Years Experience" decimals={1} />
                   <StatCard icon="/assets/Countries_Served.png" value="3" label="Countries Served" />
                 </div>
               </div>
@@ -523,42 +525,92 @@ const Portfolio = () => {
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 px-0">
               <SkillCard icon="react" title="Frontend" skills={["React.js", "Next.js", "Redux", "JS", "HTML", "CSS"]} percent={90} theme="pastel-peach" />
-              <SkillCard icon="https://img.icons8.com/fluency/96/artificial-intelligence.png" title="AI Dev" skills={["Cursor", "GitHub Copilot", "Lovable", "ChatGPT"]} percent={92} theme="pastel-blue" />
+              <SkillCard
+                icon="docker"
+                title="DevOps & Cloud Tools"
+                skills={["Docker", "Kubernetes", "Linux", "Deployment"]}
+                percent={80}
+                theme="pastel-blue"
+              />
               <SkillCard icon="nodedotjs" title="Backend" skills={["Node.js", "Express", "Python", "Flask", "Auth"]} percent={85} theme="pastel-green" />
               <SkillCard icon="n8n" title="Automation" skills={["n8n", "Google APIs", "Meta APIs", "Bots"]} percent={85} theme="pastel-purple" />
               <SkillCard icon="postgresql" title="Databases" skills={["PostgreSQL", "MongoDB", "Supabase", "Redis"]} percent={80} theme="pastel-peach" />
               <SkillCard icon="git" title="Tools" skills={["Git", "GitHub", "Postman", "CORS"]} percent={88} theme="pastel-blue" />
+              <SkillCard icon="https://img.icons8.com/fluency/96/artificial-intelligence.png" title="AI Dev" skills={[
+                "ChatGPT",
+                "Cursor",
+                "Lovable",
+                "Claude",
+                "Ollama",
+                "LLM APIs",
+                "RAG Systems",
+                "AI Agents",
+                "Prompt Engineering"
+              ]} percent={92} theme="pastel-blue" />
+              <SkillCard
+                icon="python"
+                title="Python Development"
+                skills={["Python", "FastAPI", "REST APIs", "JWT Authentication", "API Integration", "Backend Development"]}
+                percent={80}
+                theme="pastel-green"
+              />
+              <SkillCard
+                icon="redis"
+                title="Redis & Caching"
+                skills={["Redis", "Caching", "Session Management", "Rate Limiting", "Data Structures", "Performance Optimization"]}
+                percent={80}
+                theme="pastel-peach"
+              />
             </div>
           </Section>
 
           {/* --- SECTION 5: EXPERIENCE --- */}
+
           <Section id="experience" className="py-8 max-w-[1200px] mx-auto px-4">
-            <h2 className="text-3xl md:text-5xl font-bold mb-6 shimmer-text">Work Experience</h2>
+            <h2 className="text-3xl md:text-5xl font-bold mb-6 shimmer-text">
+              Work Experience
+            </h2>
 
             <div>
               <div className="glass-card p-6 md:p-8 relative">
-                <h3 className="text-2xl font-bold text-[#0f172a]">Full Stack Developer</h3>
-                <p className="text-[#2dd4bf] font-semibold mb-2">Morpheme Webnexus Pvt Ltd</p>
-                <p className="text-[#64748b] text-sm mb-4 uppercase tracking-widest">Dec 2024 – May 7, 2026 | Greater Noida, India</p>
+                <h3 className="text-2xl font-bold text-[#0f172a]">
+                  Full Stack Developer
+                </h3>
+
+                <p className="text-[#2dd4bf] font-semibold mb-2">
+                  Morpheme Webnexus Pvt Ltd
+                </p>
+
+                <p className="text-[#64748b] text-sm mb-4 uppercase tracking-widest">
+                  Dec 2024 – May 7, 2026 | Greater Noida, India
+                </p>
 
                 <ul className="space-y-3">
                   {[
-                    "Built and deployed 6 production web applications for clients across India, Australia, and the US",
-                    "Designed REST APIs with JWT authentication and role-based access control for multi-tenant systems",
-                    "Implemented Redis caching for high-frequency queries, improving backend response performance",
-                    "Developed n8n automation workflows integrating Google, Meta, Notion, Slack, and WhatsApp APIs",
-                    "Built WhatsApp-based multi-channel outreach system for a political campaign platform at scale",
-                    "Delivered end-to-end features from design to production, collaborating directly with international clients"
+                    "Built, developed, and deployed 6 production-ready web applications for clients across India, Australia, and the US.",
+                    "Developed responsive frontend applications using React.js, Next.js, JavaScript, and TypeScript.",
+                    "Designed and implemented scalable backend services using Node.js, Express.js, Python, and FastAPI.",
+                    "Designed RESTful APIs with JWT authentication, role-based access control (RBAC), and secure authorization.",
+                    "Worked with PostgreSQL, MongoDB, and Supabase for database design, queries, and data management.",
+                    "Implemented Redis caching and session management to improve backend performance and application responsiveness.",
+                    "Used Docker for application containerization and worked with Kubernetes concepts for container orchestration and deployment.",
+                    "Integrated third-party services including Google APIs, Meta APIs, Notion, Slack, and WhatsApp APIs.",
+                    "Developed n8n automation workflows to streamline business processes and API integrations.",
+                    "Worked on AI-powered application features involving LLM API integration, RAG systems, and AI-assisted workflows.",
+                    "Delivered end-to-end features, from development and testing to deployment, while collaborating with international clients."
                   ].map((point, i) => (
                     <li key={i} className="flex items-start">
                       <span className="w-1.5 h-1.5 bg-[#2dd4bf] rounded-full mt-2 mr-3 flex-shrink-0" />
-                      <span className="text-[#64748b] text-sm md:text-base">{point}</span>
+                      <span className="text-[#64748b] text-sm md:text-base">
+                        {point}
+                      </span>
                     </li>
                   ))}
                 </ul>
               </div>
             </div>
           </Section>
+
 
           {/* --- SECTION 6: PROJECTS --- */}
           <Section id="projects" className="py-8 max-w-[1400px] mx-auto px-4">
@@ -569,50 +621,91 @@ const Portfolio = () => {
                 name="Pathway"
                 desc="School & Institution Management System. Full-stack academic platform with timetable generation, role-based dashboards, and attendance tracking."
                 tech={["React.js", "Node.js", "Express.js", "PostgreSQL"]}
-                link="https://pathway.hireacoder.in/"
+                link="https://pathwaystudycenter.info/"
+                image="/projects/pathway.jpeg"
+                highlights={[
+                  "Developed role-based dashboards for institution users.",
+                  "Implemented timetable generation and attendance management.",
+                  "Built emergency request and notification workflows.",
+                  "Designed REST APIs and database operations."
+                ]}
               />
+
+              {/* MyConnexa */}
               <ProjectCard
                 name="MyConnexa"
-                desc="Election Campaign Intelligence Platform. AI-powered campaign platform with voter segmentation, real-time analytics, and WhatsApp outreach."
-                tech={["React.js", "Flask", "Python", "Supabase"]}
+                desc="Election Campaign Intelligence Platform. An AI-powered campaign management platform featuring voter segmentation, community insights, sentiment analysis, influencer identification, real-time analytics, and WhatsApp outreach."
+                tech={["React.js", "Node.js", "Express.js", "Supabase", "AI Integration", "WhatsApp API"]}
                 link="https://www.myconnexa.app/"
+                image="/projects/myconnexa.png"
+                highlights={[
+                  "Developed campaign management features with community and voter insights.",
+                  "Implemented sentiment analysis and influencer identification.",
+                  "Integrated WhatsApp outreach, analytics, and referral tracking.",
+                  "Built backend APIs and database integrations for campaign workflows."
+                ]}
               />
+
+              {/* Rakaarituals */}
               <ProjectCard
                 name="Rakaarituals"
-                desc="Spiritual Wellness E-Commerce Platform. Full storefront, catalog, cart, checkout, and admin panel — with Cloudinary media, order tracking, returns, and auth."
+                desc="Spiritual Wellness E-Commerce Platform. A complete online storefront with product catalog, shopping cart, checkout, customer accounts, and admin management."
                 tech={["Next.js", "Node.js", "MongoDB", "Cloudinary", "React.js"]}
-                link="https://rakaarituals.com"
+                link="https://rakaarituals.com/"
+                image="/projects/rakaarituals.png"
                 highlights={[
-                  "Built the full e-commerce platform end-to-end — storefront, product catalog, cart, checkout, and admin panel — using Next.js and MongoDB.",
-                  "Implemented Cloudinary-based image pipelines for fast, optimized product media delivery across the storefront.",
-                  "Developed customer-facing features including order tracking, returns workflow, and account authentication.",
-                  "Built an admin panel for product, order, and content management, enabling the business to operate independently post-launch.",
+                  "Built the complete e-commerce platform, including storefront, catalog, cart, and checkout.",
+                  "Implemented Cloudinary image optimization and media delivery.",
+                  "Developed customer authentication, order tracking, and returns workflows.",
+                  "Created an admin panel for product, order, and content management."
                 ]}
               />
+
+              {/* Adlyngo */}
               <ProjectCard
                 name="Adlyngo"
-                desc="Creative & Digital Growth Agency Website. Marketing site with galleries, testimonials, lead capture, WhatsApp contact, and SEO-focused performance."
+                desc="Creative & Digital Growth Agency Website. A modern agency platform featuring marketing services, creative galleries, video showcases, testimonials, and lead generation."
                 tech={["Next.js", "Node.js", "MongoDB", "Cloudinary", "React.js"]}
-                link="https://adlyngo.com"
+                link="https://adlyngo.com/"
+                image="/projects/adlyngo.png"
                 highlights={[
-                  "Delivered the complete marketing website — home, video gallery, creative gallery, testimonials, and contact/lead capture pages — using Next.js.",
-                  "Integrated Cloudinary for optimized delivery of media-heavy creative and video gallery content.",
-                  "Built a WhatsApp-integrated contact flow and newsletter signup to support lead generation for the agency.",
-                  "Focused on performance and SEO to support the agency's client-facing case studies and portfolio showcase.",
+                  "Developed responsive marketing pages, video galleries, and creative showcases.",
+                  "Integrated Cloudinary for optimized image and video delivery.",
+                  "Built WhatsApp contact and newsletter subscription workflows.",
+                  "Implemented lead generation forms and SEO-focused website optimization."
                 ]}
               />
+
+              {/* ShowTrail */}
               <ProjectCard
                 name="ShowTrail"
-                desc="Influencer & Brand Admin Panel. Scalable admin panel for influencer-brand workflows, Amazon listings, and giveaway campaigns."
-                tech={["React.js", "Node.js", "Express.js", "PostgreSQL"]}
+                desc="Influencer & Brand Management Platform. A scalable administration system supporting influencer-brand partnerships, Amazon product tracking, consent management, and giveaway campaigns."
+                tech={["React.js", "Node.js", "Express.js", "PostgreSQL", "REST APIs"]}
                 link="https://admin.showtrail.app/auth"
+                image="/projects/showtrail.png"
+                highlights={[
+                  "Developed admin dashboards for influencer and brand management.",
+                  "Implemented multi-factor authentication and partner onboarding.",
+                  "Built consent and data transfer workflows.",
+                  "Integrated Amazon product tracking, coupons, and giveaway management."
+                ]}
               />
+
+              {/* The Growth Agent */}
               <ProjectCard
                 name="The Growth Agent"
-                desc="AI Business Solutions Website. Responsive business site with lead-gen CTAs and automated onboarding workflows."
-                tech={["React.js", "n8n", "Lovable AI"]}
-                link="https://www.thegrowthagent.com.au/"
+                desc="AI Business Solutions Website. A responsive business platform designed to showcase AI-powered services, capture leads, and automate customer onboarding."
+                tech={["React.js", "JavaScript", "n8n", "Lovable AI", "REST APIs"]}
+                link="https://www.thegrowthengine.com.au/"
+                image="/projects/the-growth-agent.png"
+                highlights={[
+                  "Developed a responsive business website with conversion-focused landing pages.",
+                  "Integrated lead capture forms and automated onboarding workflows.",
+                  "Built n8n workflows for business process automation and integrations.",
+                  "Optimized website content and SEO for an Australian client."
+                ]}
               />
+
             </div>
           </Section>
 
@@ -924,23 +1017,32 @@ const SkillCard = ({ icon, title, skills, percent, theme = "glass-card" }) => {
 };
 
 
-const ProjectCard = ({ name, desc, tech, link, highlights }) => {
+
+const ProjectCard = ({ name, desc, tech, link, highlights, image }) => {
   const tiltRef = useRef(null);
-  const [tilt, setTilt] = useState({ x: 0, y: 0, shineX: 50, shineY: 50 });
+  const [tilt, setTilt] = useState({
+    x: 0,
+    y: 0,
+    shineX: 50,
+    shineY: 50
+  });
 
   const handleMouseMove = (e) => {
     const card = e.currentTarget;
     const rect = card.getBoundingClientRect();
     const x = e.clientX - rect.left;
     const y = e.clientY - rect.top;
-    const centerX = rect.width / 2;
-    const centerY = rect.height / 2;
-    const rotateX = (centerY - y) / 25;
-    const rotateY = (x - centerX) / 25;
-    setTilt({ x: rotateX, y: rotateY, shineX: (x / rect.width) * 100, shineY: (y / rect.height) * 100 });
+
+    setTilt({
+      x: (rect.height / 2 - y) / 25,
+      y: (x - rect.width / 2) / 25,
+      shineX: (x / rect.width) * 100,
+      shineY: (y / rect.height) * 100
+    });
   };
 
-  const handleMouseLeave = () => setTilt({ x: 0, y: 0, shineX: 50, shineY: 50 });
+  const handleMouseLeave = () =>
+    setTilt({ x: 0, y: 0, shineX: 50, shineY: 50 });
 
   return (
     <div
@@ -950,30 +1052,79 @@ const ProjectCard = ({ name, desc, tech, link, highlights }) => {
       onMouseLeave={handleMouseLeave}
       style={{
         transform: `perspective(1000px) rotateX(${tilt.x}deg) rotateY(${tilt.y}deg)`,
-        transition: 'transform 0.1s ease-out'
+        transition: "transform 0.1s ease-out"
       }}
     >
       <div className="h-2 w-full bg-gradient-to-r from-[#2dd4bf] to-[#0d9488]" />
+
+      {/* Browser Window Preview */}
+      <div className="mx-5 mt-5 overflow-hidden rounded-xl border border-slate-200 shadow-lg bg-white">
+
+        {/* Browser Header */}
+        <div className="h-10 bg-slate-100 border-b border-slate-200 flex items-center px-4 gap-2">
+          <span className="w-3 h-3 rounded-full bg-red-400" />
+          <span className="w-3 h-3 rounded-full bg-yellow-400" />
+          <span className="w-3 h-3 rounded-full bg-green-400" />
+
+          <div className="ml-3 flex-1 bg-white rounded-md px-3 py-1 text-[10px] text-slate-400 truncate">
+            {link}
+          </div>
+        </div>
+
+        {/* Website Screenshot */}
+        <div className="relative aspect-[16/9] bg-slate-50 overflow-hidden">
+          {image ? (
+            <img
+              src={image}
+              alt={`${name} project preview`}
+              className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+              loading="lazy"
+            />
+          ) : (
+            <div className="w-full h-full flex items-center justify-center text-slate-400">
+              <div className="text-center">
+                <p className="text-3xl font-bold">{name}</p>
+                <p className="text-xs mt-2">Project Preview</p>
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {/* Project Details */}
       <div className="p-8">
-        <h3 className="text-2xl font-bold mb-4 text-[#0f172a]">{name}</h3>
-        <p className={`text-[#64748b] leading-relaxed font-medium ${highlights?.length ? 'mb-4' : 'mb-6'}`}>{desc}</p>
+        <h3 className="text-2xl font-bold mb-4 text-[#0f172a]">
+          {name}
+        </h3>
+
+        <p className={`text-[#64748b] leading-relaxed font-medium ${highlights?.length ? "mb-4" : "mb-6"}`}>
+          {desc}
+        </p>
+
         {highlights?.length ? (
           <ul className="space-y-2 mb-6">
             {highlights.map((point) => (
               <li key={point} className="flex items-start">
                 <span className="w-1.5 h-1.5 bg-[#2dd4bf] rounded-full mt-2 mr-3 flex-shrink-0" />
-                <span className="text-[#64748b] text-sm leading-relaxed">{point}</span>
+                <span className="text-[#64748b] text-sm leading-relaxed">
+                  {point}
+                </span>
               </li>
             ))}
           </ul>
         ) : null}
+
         <div className="flex flex-wrap gap-2 mb-8">
-          {tech.map(t => (
-            <span key={t} className="px-3 py-1 border border-[#2dd4bf]/20 text-[#2dd4bf] text-xs font-bold rounded-lg uppercase">
+          {tech.map((t) => (
+            <span
+              key={t}
+              className="px-3 py-1 border border-[#2dd4bf]/20 text-[#2dd4bf] text-xs font-bold rounded-lg uppercase"
+            >
               {t}
             </span>
           ))}
         </div>
+
         <a
           href={link}
           target="_blank"
@@ -994,6 +1145,7 @@ const ProjectCard = ({ name, desc, tech, link, highlights }) => {
     </div>
   );
 };
+
 
 const EducationCard = ({ title, school, year, score, icon, theme = "glass-card" }) => {
 
