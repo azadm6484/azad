@@ -195,7 +195,7 @@ const Portfolio = () => {
     e.preventDefault();
     setFormStatus('sending');
     try {
-      const response = await fetch('https://n8n-lxyp.onrender.com/webhook/7ccecc54-64fb-4184-bfef-a4569c04c2d4', {
+      const response = await fetch('https://portfoliobackend-ten.vercel.app/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
